@@ -1,0 +1,79 @@
+{
+  "contract": {
+    "journey": "store-pickup",
+    "revision": "fix-7",
+    "fixture": "uncollected-order",
+    "role": "clerk",
+    "required": [
+      "open-pending-order",
+      "confirm-pickup",
+      "see-collected-status"
+    ]
+  },
+  "runs": [
+    {
+      "journey": "store-pickup",
+      "revision": "fix-7",
+      "fixture": "uncollected-order",
+      "role": "clerk",
+      "passed": true,
+      "observed": [
+        "open-pending-order",
+        "confirm-pickup",
+        "see-collected-status"
+      ],
+      "id": "same-journey"
+    },
+    {
+      "journey": "store-pickup",
+      "revision": "fix-7",
+      "fixture": "collected-order",
+      "role": "clerk",
+      "passed": true,
+      "observed": [
+        "open-pending-order",
+        "see-collected-status"
+      ],
+      "id": "already-collected"
+    },
+    {
+      "journey": "store-pickup",
+      "revision": "fix-6",
+      "fixture": "uncollected-order",
+      "role": "clerk",
+      "passed": true,
+      "observed": [
+        "open-pending-order",
+        "confirm-pickup",
+        "see-collected-status"
+      ],
+      "id": "old-revision"
+    },
+    {
+      "journey": "store-pickup",
+      "revision": "fix-7",
+      "fixture": "uncollected-order",
+      "role": "clerk",
+      "passed": true,
+      "observed": [
+        "see-collected-status",
+        "confirm-pickup",
+        "open-pending-order"
+      ],
+      "id": "wrong-order"
+    },
+    {
+      "journey": "store-pickup",
+      "revision": "fix-7",
+      "fixture": "uncollected-order",
+      "role": "manager",
+      "passed": true,
+      "observed": [
+        "open-pending-order",
+        "confirm-pickup",
+        "see-collected-status"
+      ],
+      "id": "different-role"
+    }
+  ]
+}
